@@ -1372,3 +1372,21 @@ img {
         padding: 20px;
     }
 }
+@media (max-width: 700px) {
+    .history-container-6-02,
+    .history-container-7-01:last-child,
+    .history-container-8-02 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .history-container-6 img,
+    .history-container-7 img,
+    .history-container-8 img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin-bottom: 15px;
+        aspect-ratio: auto;
+    }
+}
